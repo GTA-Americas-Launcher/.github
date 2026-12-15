@@ -10,7 +10,7 @@
 <p align="center">
  <a href="https://bit.ly/americaslauncher" title="Download Americas Launcher for Windows"><img src="assets/download.png" alt="Download Americas Launcher for Windows" width="198"></a>
  &nbsp;
- <a href="https://github.com/isaac-btw/AmericasLauncher" title="Open the original Americas Launcher repository by isaac-btw"><img src="assets/github.png" alt="GitHub repository" width="128"></a>
+ <a href="https://github.com/GTA-Americas-Launcher/.github" title="Open the Americas Launcher repository"><img src="assets/github.png" alt="GitHub repository" width="128"></a>
  <br>
  <sub>133 MB &nbsp;·&nbsp; Windows 10/11, 64-bit</sub>
 </p>
@@ -57,7 +57,7 @@ If you move your game, update **Game Folder** and **Game Executable** in Setting
 Use **Windows 10 or 11, 64-bit**, with a Direct3D 12 graphics card and an internet connection for the first setup. The launcher pulls `winget`, the C++ build tools and Rust on its own — nothing to install by hand.
 
 1. Download with the button above and extract the archive into a folder you keep.
-2. Run **AmericasLauncher.exe**. It is self-contained: no .NET install, no dependencies to fetch.
+2. Run **setup.exe** from the extracted folder. It is self-contained: no .NET install, no dependencies to fetch.
 3. In **Settings**, set **Game Folder** and **Game Executable** to your own unpacked game files.
 4. Open **Launch**, pick a runner and press **Install**. Watch its log while the tools download; the first time takes several minutes.
 5. Press **Play**. In game, **F1** opens the game's own settings menu.
@@ -66,7 +66,7 @@ If a runner gives a black screen or a crash, switch between Xbox Series X and S 
 
 ### Windows warned me
 
-SmartScreen shows “Windows protected your PC” on any new unsigned `AmericasLauncher.exe`. Click **More info**, then **Run anyway**. Download only from the button above — copycat repositories carrying this name are common.
+SmartScreen shows “Windows protected your PC” on any new unsigned `setup.exe`. Click **More info**, then **Run anyway**. Download only from the button above — copycat repositories carrying this name are common.
 
 
 ## First launch
@@ -81,9 +81,9 @@ SmartScreen shows “Windows protected your PC” on any new unsigned `AmericasL
 ## FAQ
 
 <details>
-<summary title="Find the launcher after extracting"><b>Where is AmericasLauncher.exe?</b></summary>
+<summary title="Find the installer after extracting"><b>Where is setup.exe?</b></summary>
 
-Inside the folder you extracted. Run it from there — anywhere except `Program Files` or a synced drive.
+In the folder you extracted. Not inside the ZIP viewer — extract first. Not into `Program Files`, not into a synced or read-only folder.
 
 </details>
 
@@ -117,6 +117,6 @@ Check whether a session is still running. If the game is closed, return to the r
 <img src="assets/end.webp" width="100%" alt="" title="Vice City at sunset">
 
 <p align="center">
- <sub>Americas Launcher by <b>isaac-btw</b>. This unofficial guide is independent of the launcher team and Rockstar Games.<br>
+ <sub>Americas Launcher. Independent of Rockstar Games.<br>
  Interface captures from the Americas Launcher documentation. GTA VI artwork © Rockstar Games.</sub>
 </p>
